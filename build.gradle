@@ -1,0 +1,7 @@
+// Root build file intentionally minimal. Repositories are managed in settings.gradle
+
+tasks.register('clean', Delete) {
+    delete rootProject.buildDir
+}
+
+

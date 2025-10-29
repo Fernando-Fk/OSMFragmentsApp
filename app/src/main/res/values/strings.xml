@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OSMFragmentsApp</string>
+    <string name="marker_name_hint">Nombre del marcador</string>
+    <string name="marker_desc_hint">Descripción del marcador</string>
+    <string name="save_marker">Guardar marcador</string>
+    <string name="map_title">Mapa</string>
+    <string name="saved_success">Marcador guardado</string>
+    <string name="permission_denied">Permiso de ubicación denegado</string>
+    <string name="marker_dialog_title">Información del marcador</string>
+    <string name="label_lat">Latitud</string>
+    <string name="label_lon">Longitud</string>
+</resources>
